@@ -1,0 +1,16 @@
+### Get Product
+GET http://localhost:8080/api/v1/product HTTP/1.1
+
+
+### Get Product
+GET http://localhost:8080/api/v1/product HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTk0MjA4ODQsImlkIjozLCJsZXZlbCI6Im5vcm1hbCIsInVzZXJuYW1lIjoiYWRtaW4yIn0.TjwDVK2_IwoIqC5XT1nG32eKxjfvYm2G7H0N8DgirZ8
+
+### Create
+POST http://localhost:8080/api/v1/product HTTP/1.1
+Content-Type: application/json
+
+{
+    "username": "admin",
+    "password": "1234"
+}
